@@ -1,0 +1,27 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"android": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "km7dev.mobile-keybinds",
+	"name": "Mobile Keybinds",
+	"version": "v1.0.0",
+	"developer": "km7dev",
+	"description": "",
+	"links": {
+		"source": "https://github.com/kingminer7/mobile-keybinds",
+		"community": "https://discord.gg/UJrGkkSzXc"
+	},
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"controller-ui": {
+			"type": "bool",
+			"name": "Controller Hints",
+			"description": "If the controller sprites hints should show.",
+			"default": true
+		}
+	}
+}
